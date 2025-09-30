@@ -1,0 +1,48 @@
+SPRINGFIELD MEDICAL LABORATORY
+Lab Results Report
+
+Patient: John Doe
+MRN: MRN001
+Date of Collection: March 14, 2024
+Date of Report: March 15, 2024
+
+COMPLETE BLOOD COUNT (CBC)
+--------------------------------
+WBC:          7.5 K/uL        [4.5-11.0]     NORMAL
+RBC:          4.8 M/uL        [4.5-5.9]      NORMAL
+Hemoglobin:   14.2 g/dL       [13.5-17.5]    NORMAL
+Hematocrit:   42%             [38-50]        NORMAL
+Platelets:    225 K/uL        [150-400]      NORMAL
+
+COMPREHENSIVE METABOLIC PANEL
+--------------------------------
+Glucose:      118 mg/dL       [70-100]       HIGH
+BUN:          18 mg/dL        [7-20]         NORMAL
+Creatinine:   0.9 mg/dL       [0.7-1.3]      NORMAL
+Sodium:       140 mmol/L      [136-145]      NORMAL
+Potassium:    4.2 mmol/L      [3.5-5.1]      NORMAL
+Chloride:     102 mmol/L      [98-107]       NORMAL
+CO2:          24 mmol/L       [23-29]        NORMAL
+Calcium:      9.5 mg/dL       [8.5-10.5]     NORMAL
+ALT:          28 U/L          [7-56]         NORMAL
+AST:          22 U/L          [10-40]        NORMAL
+
+LIPID PANEL
+--------------------------------
+Total Cholesterol:  185 mg/dL  [<200]        NORMAL
+LDL Cholesterol:    105 mg/dL  [<100]        HIGH
+HDL Cholesterol:    52 mg/dL   [>40]         NORMAL
+Triglycerides:      140 mg/dL  [<150]        NORMAL
+
+HEMOGLOBIN A1c
+--------------------------------
+HbA1c:        6.8%            [<5.7%]        ELEVATED
+
+Notes:
+- Glucose slightly elevated, consistent with Type 2 Diabetes diagnosis
+- LDL cholesterol marginally elevated, continue statin therapy
+- HbA1c indicates fair diabetes control
+- Kidney function normal
+
+Ordering Physician: Dr. Sarah Smith
+Reviewed by: Dr. Sarah Smith, MD

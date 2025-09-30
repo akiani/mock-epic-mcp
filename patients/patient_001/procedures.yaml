@@ -1,0 +1,15 @@
+- id: proc-1
+  date: 2024-06-20
+  name: Colonoscopy with polypectomy
+  provider: Dr. Robert Johnson
+  indication: Routine screening, age 50+
+  outcome: Single polyp removed from ascending colon, sent for pathology. Benign adenomatous polyp confirmed.
+  location: Springfield Endoscopy Center
+
+- id: proc-2
+  date: 2023-01-10
+  name: Upper respiratory infection visit
+  provider: Dr. Sarah Smith
+  indication: Cough and congestion for 5 days
+  outcome: Diagnosed with viral upper respiratory infection. Supportive care recommended.
+  location: Springfield Primary Care

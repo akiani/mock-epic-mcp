@@ -1,0 +1,62 @@
+- id: cond-1
+  name: Stage IV Colorectal Adenocarcinoma
+  status: active
+  onset_date: 2024-03-22
+  severity: severe
+  notes: Primary tumor in sigmoid colon with metastases to liver and lungs. Currently on FOLFOX chemotherapy regimen.
+
+- id: cond-2
+  name: Metastatic Disease to Liver
+  status: active
+  onset_date: 2024-03-22
+  severity: severe
+  notes: Multiple hepatic lesions identified on CT imaging
+
+- id: cond-3
+  name: Metastatic Disease to Lungs
+  status: active
+  onset_date: 2024-03-22
+  severity: severe
+  notes: Bilateral pulmonary nodules consistent with metastatic disease
+
+- id: cond-4
+  name: Anemia
+  status: active
+  onset_date: 2024-01-15
+  severity: moderate
+  notes: Secondary to chronic GI bleeding and chemotherapy
+
+- id: cond-5
+  name: Chemotherapy-Induced Peripheral Neuropathy
+  status: active
+  onset_date: 2024-05-10
+  severity: moderate
+  notes: Grade 2 peripheral neuropathy with tingling and numbness in hands and feet from oxaliplatin, now on gabapentin
+
+- id: cond-6
+  name: Ascites
+  status: active
+  onset_date: 2024-11-18
+  severity: mild
+  notes: Small-volume ascites identified on CT imaging, likely malignant
+
+- id: cond-7
+  name: Hypertension
+  status: active
+  onset_date: 2018-03-15
+  severity: mild
+  notes: Well-controlled on lifestyle modifications and low-dose medication
+
+- id: cond-8
+  name: Hyperlipidemia
+  status: active
+  onset_date: 2019-08-20
+  severity: mild
+  notes: Managed with statin therapy, discontinued during cancer treatment due to interactions
+
+- id: cond-9
+  name: Anxiety Disorder
+  status: active
+  onset_date: 2024-04-01
+  severity: moderate
+  notes: Situational anxiety related to cancer diagnosis, managed with lorazepam PRN and counseling

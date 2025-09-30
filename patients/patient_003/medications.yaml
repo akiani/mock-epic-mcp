@@ -1,0 +1,99 @@
+- id: med-1
+  name: FOLFOX Chemotherapy (5-FU, Leucovorin, Oxaliplatin)
+  status: active
+  start_date: 2024-04-15
+  instructions: IV infusion every 2 weeks at oncology clinic
+  prescriber: Dr. Michael Anderson
+
+- id: med-2
+  name: Ondansetron 8mg
+  status: active
+  start_date: 2024-04-15
+  instructions: Take every 8 hours as needed for nausea
+  prescriber: Dr. Michael Anderson
+
+- id: med-3
+  name: Prochlorperazine 10mg
+  status: active
+  start_date: 2024-04-15
+  instructions: Take as needed for breakthrough nausea
+  prescriber: Dr. Michael Anderson
+
+- id: med-4
+  name: Dexamethasone 4mg
+  status: active
+  start_date: 2024-04-15
+  instructions: Take on day before, day of, and day after chemotherapy
+  prescriber: Dr. Michael Anderson
+
+- id: med-5
+  name: Loperamide 2mg
+  status: active
+  start_date: 2024-05-01
+  instructions: Take as needed for diarrhea
+  prescriber: Dr. Michael Anderson
+
+- id: med-6
+  name: Ferrous Sulfate 325mg
+  status: active
+  start_date: 2024-02-01
+  instructions: Take once daily for anemia
+  prescriber: Dr. Michael Anderson
+
+- id: med-7
+  name: Lorazepam 0.5mg
+  status: active
+  start_date: 2024-04-20
+  instructions: Take as needed for anxiety
+  prescriber: Dr. Michael Anderson
+
+- id: med-8
+  name: Gabapentin 300mg
+  status: active
+  start_date: 2024-10-15
+  instructions: Take three times daily for neuropathic pain
+  prescriber: Dr. Rachel Martinez
+
+- id: med-9
+  name: Bevacizumab (Avastin)
+  status: active
+  start_date: 2024-09-15
+  instructions: IV infusion 5mg/kg every 2 weeks with chemotherapy
+  prescriber: Dr. Michael Anderson
+
+- id: med-10
+  name: Oxycodone 5mg
+  status: active
+  start_date: 2024-11-20
+  instructions: Take every 6 hours as needed for pain, not to exceed 4 doses per day
+  prescriber: Dr. Michael Anderson
+
+- id: med-11
+  name: Docusate Sodium 100mg
+  status: active
+  start_date: 2024-11-20
+  instructions: Take twice daily for constipation prevention
+  prescriber: Dr. Michael Anderson
+
+- id: med-12
+  name: Aspirin 81mg
+  status: active
+  start_date: 2020-06-15
+  instructions: Take once daily for cardiovascular protection
+  prescriber: Dr. Patricia Williams
+
+- id: med-13
+  name: FOLFIRI Chemotherapy (5-FU, Leucovorin, Irinotecan)
+  status: active
+  start_date: 2024-11-25
+  instructions: IV infusion every 2 weeks at oncology clinic
+  prescriber: Dr. Michael Anderson
+
+- id: med-14
+  name: FOLFOX Chemotherapy (5-FU, Leucovorin, Oxaliplatin)
+  status: discontinued
+  start_date: 2024-04-15
+  end_date: 2024-09-10
+  instructions: IV infusion every 2 weeks at oncology clinic
+  prescriber: Dr. Michael Anderson
+  discontinuation_reason: Treatment modification due to neuropathy and disease progression

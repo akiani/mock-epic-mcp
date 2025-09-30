@@ -1,0 +1,13 @@
+- id: med-1
+  name: Levothyroxine 75mcg
+  status: active
+  start_date: 2020-02-20
+  instructions: Take once daily on empty stomach for hypothyroidism
+  prescriber: Dr. Emily Chen
+
+- id: med-2
+  name: Escitalopram 10mg
+  status: active
+  start_date: 2021-09-15
+  instructions: Take once daily for anxiety management
+  prescriber: Dr. Emily Chen

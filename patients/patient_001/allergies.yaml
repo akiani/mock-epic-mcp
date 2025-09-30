@@ -1,0 +1,11 @@
+- id: allergy-1
+  allergen: Penicillin
+  reaction: Hives, difficulty breathing
+  severity: severe
+  recorded_date: 2020-05-10
+
+- id: allergy-2
+  allergen: Shellfish
+  reaction: Mild rash
+  severity: mild
+  recorded_date: 2018-03-22

@@ -1,0 +1,5 @@
+- id: allergy-1
+  allergen: Latex
+  reaction: Contact dermatitis
+  severity: moderate
+  recorded_date: 2019-04-15

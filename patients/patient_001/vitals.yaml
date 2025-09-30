@@ -1,0 +1,32 @@
+- id: vital-1
+  date: 2024-03-15
+  blood_pressure: 128/82
+  heart_rate: 72
+  temperature: 98.4
+  respiratory_rate: 16
+  oxygen_saturation: 98
+  weight: 185
+  height: 70
+  bmi: 26.6
+
+- id: vital-2
+  date: 2023-12-10
+  blood_pressure: 132/84
+  heart_rate: 76
+  temperature: 98.6
+  respiratory_rate: 14
+  oxygen_saturation: 99
+  weight: 188
+  height: 70
+  bmi: 27.0
+
+- id: vital-3
+  date: 2023-09-20
+  blood_pressure: 130/80
+  heart_rate: 74
+  temperature: 98.5
+  respiratory_rate: 16
+  oxygen_saturation: 98
+  weight: 190
+  height: 70
+  bmi: 27.3

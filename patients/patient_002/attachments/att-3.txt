@@ -1,0 +1,35 @@
+SPRINGFIELD MEDICAL LABORATORY
+Thyroid Function Test Results
+
+Patient: Jane Smith
+MRN: MRN002
+Date of Collection: February 8, 2024
+Date of Report: February 9, 2024
+
+THYROID PANEL
+--------------------------------
+TSH:          2.1 mIU/L       [0.5-5.0]      NORMAL
+Free T4:      1.2 ng/dL       [0.8-1.8]      NORMAL
+Free T3:      3.1 pg/mL       [2.3-4.2]      NORMAL
+
+THYROID ANTIBODIES
+--------------------------------
+TPO Antibody: 45 IU/mL        [<35]          ELEVATED
+Thyroglobulin Ab: 28 IU/mL    [<40]          NORMAL
+
+INTERPRETATION:
+Thyroid function tests are within normal limits on current levothyroxine
+75mcg daily dosing. TSH is appropriately suppressed in the lower half of
+the normal range, which is appropriate for patient with Hashimoto's
+thyroiditis.
+
+Elevated TPO antibodies consistent with known autoimmune thyroiditis
+diagnosis. Clinical correlation advised.
+
+RECOMMENDATION:
+Continue current levothyroxine dose. Repeat TSH in 6 months or sooner
+if symptoms develop.
+
+Ordering Physician: Dr. Emily Chen
+Reviewed by: Dr. Emily Chen, MD
+Report Date: February 9, 2024

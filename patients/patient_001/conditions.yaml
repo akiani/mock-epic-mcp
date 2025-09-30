@@ -1,0 +1,20 @@
+- id: cond-1
+  name: Hypertension (Essential)
+  status: active
+  onset_date: 2023-01-10
+  severity: moderate
+  notes: Well-controlled on current medication regimen
+
+- id: cond-2
+  name: Type 2 Diabetes Mellitus
+  status: active
+  onset_date: 2022-06-08
+  severity: moderate
+  notes: HbA1c trending in acceptable range with Metformin
+
+- id: cond-3
+  name: Hyperlipidemia
+  status: active
+  onset_date: 2023-02-15
+  severity: mild
+  notes: LDL slightly elevated, managed with Atorvastatin

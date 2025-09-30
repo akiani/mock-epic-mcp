@@ -1,0 +1,20 @@
+- id: med-1
+  name: Lisinopril 10mg
+  status: active
+  start_date: 2023-01-15
+  instructions: Take once daily for hypertension management
+  prescriber: Dr. Sarah Smith
+
+- id: med-2
+  name: Metformin 500mg
+  status: active
+  start_date: 2022-06-10
+  instructions: Take twice daily with meals for type 2 diabetes
+  prescriber: Dr. Sarah Smith
+
+- id: med-3
+  name: Atorvastatin 20mg
+  status: active
+  start_date: 2023-03-01
+  instructions: Take once daily at bedtime for cholesterol management
+  prescriber: Dr. Sarah Smith

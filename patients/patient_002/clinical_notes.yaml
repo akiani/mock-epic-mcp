@@ -1,0 +1,35 @@
+- id: note-1
+  date: 2024-02-10
+  type: Progress Note
+  provider: Dr. Emily Chen
+  summary: Follow-up for hypothyroidism and anxiety
+  content: |
+    Patient reports feeling well overall. Thyroid medication appears to be at
+    appropriate dose based on recent TSH levels. Anxiety well-controlled on
+    current SSRI dose.
+
+    Assessment: Hypothyroidism and Generalized Anxiety Disorder - stable
+
+    Plan: Continue current medications. Recheck TSH in 6 months.
+  attachments:
+    - id: att-3
+      filename: thyroid-labs-2024-02.txt
+      type: text/plain
+      description: TSH and thyroid panel results
+
+- id: note-2
+  date: 2024-08-05
+  type: Prenatal Visit
+  provider: Dr. Lisa Martinez
+  summary: First prenatal visit - 8 weeks gestation
+  content: |
+    Patient presents for initial prenatal visit. Last menstrual period 6 weeks ago.
+    Ultrasound confirms intrauterine pregnancy at approximately 8 weeks gestation.
+    Fetal heartbeat detected at 165 bpm.
+
+    Patient reports mild nausea, no vomiting. Taking prenatal vitamins.
+    Discussed continuing levothyroxine during pregnancy with dose adjustment.
+    Will coordinate with endocrinology for thyroid monitoring.
+
+    Plan: Standard prenatal care, return in 4 weeks. Ordered prenatal labs.
+  attachments: []

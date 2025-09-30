@@ -1,0 +1,93 @@
+- id: lab-1
+  date: 2024-03-14
+  test_name: Complete Blood Count
+  ordering_provider: Dr. Sarah Smith
+  results:
+    - component: WBC
+      value: "7.5"
+      unit: K/uL
+      reference_range: 4.5-11.0
+      status: normal
+    - component: RBC
+      value: "4.8"
+      unit: M/uL
+      reference_range: 4.5-5.9
+      status: normal
+    - component: Hemoglobin
+      value: "14.2"
+      unit: g/dL
+      reference_range: 13.5-17.5
+      status: normal
+    - component: Platelets
+      value: "225"
+      unit: K/uL
+      reference_range: 150-400
+      status: normal
+
+- id: lab-2
+  date: 2024-03-14
+  test_name: Comprehensive Metabolic Panel
+  ordering_provider: Dr. Sarah Smith
+  results:
+    - component: Glucose
+      value: "118"
+      unit: mg/dL
+      reference_range: 70-100
+      status: high
+    - component: Creatinine
+      value: "0.9"
+      unit: mg/dL
+      reference_range: 0.7-1.3
+      status: normal
+    - component: Sodium
+      value: "140"
+      unit: mmol/L
+      reference_range: 136-145
+      status: normal
+    - component: Potassium
+      value: "4.2"
+      unit: mmol/L
+      reference_range: 3.5-5.1
+      status: normal
+    - component: ALT
+      value: "28"
+      unit: U/L
+      reference_range: 7-56
+      status: normal
+
+- id: lab-3
+  date: 2024-03-14
+  test_name: Lipid Panel
+  ordering_provider: Dr. Sarah Smith
+  results:
+    - component: Total Cholesterol
+      value: "185"
+      unit: mg/dL
+      reference_range: <200
+      status: normal
+    - component: LDL Cholesterol
+      value: "105"
+      unit: mg/dL
+      reference_range: <100
+      status: high
+    - component: HDL Cholesterol
+      value: "52"
+      unit: mg/dL
+      reference_range: ">40"
+      status: normal
+    - component: Triglycerides
+      value: "140"
+      unit: mg/dL
+      reference_range: <150
+      status: normal
+
+- id: lab-4
+  date: 2024-03-14
+  test_name: HbA1c
+  ordering_provider: Dr. Sarah Smith
+  results:
+    - component: Hemoglobin A1c
+      value: "6.8"
+      unit: "%"
+      reference_range: <5.7
+      status: high

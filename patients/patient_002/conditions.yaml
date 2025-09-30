@@ -1,0 +1,20 @@
+- id: cond-1
+  name: Hypothyroidism (Hashimoto's Thyroiditis)
+  status: active
+  onset_date: 2020-02-15
+  severity: moderate
+  notes: Well-controlled on Levothyroxine, TSH within normal range
+
+- id: cond-2
+  name: Generalized Anxiety Disorder
+  status: active
+  onset_date: 2021-09-10
+  severity: mild
+  notes: Stable on current SSRI therapy
+
+- id: cond-3
+  name: Pregnancy
+  status: active
+  onset_date: 2024-06-01
+  severity: null
+  notes: First trimester, 8 weeks gestation, intrauterine pregnancy confirmed

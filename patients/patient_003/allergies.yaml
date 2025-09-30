@@ -1,0 +1,5 @@
+- id: allergy-1
+  allergen: Codeine
+  reaction: Nausea, vomiting
+  severity: moderate
+  recorded_date: 2015-08-12

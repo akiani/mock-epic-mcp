@@ -1,0 +1,41 @@
+- id: lab-1
+  date: 2024-02-08
+  test_name: Thyroid Panel
+  ordering_provider: Dr. Emily Chen
+  results:
+    - component: TSH
+      value: "2.1"
+      unit: mIU/L
+      reference_range: 0.5-5.0
+      status: normal
+    - component: Free T4
+      value: "1.2"
+      unit: ng/dL
+      reference_range: 0.8-1.8
+      status: normal
+
+- id: lab-2
+  date: 2024-08-05
+  test_name: Prenatal Panel
+  ordering_provider: Dr. Lisa Martinez
+  results:
+    - component: Blood Type
+      value: O Positive
+      unit: ""
+      reference_range: N/A
+      status: normal
+    - component: Hemoglobin
+      value: "12.8"
+      unit: g/dL
+      reference_range: 12.0-16.0
+      status: normal
+    - component: Rubella Antibody
+      value: Immune
+      unit: ""
+      reference_range: Immune
+      status: normal
+    - component: HIV
+      value: Negative
+      unit: ""
+      reference_range: Negative
+      status: normal
